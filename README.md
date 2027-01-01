@@ -41,6 +41,10 @@ The project follows these main stages:
 - SHAP and LIME implementation
 - Model evaluation and comparison
 - Experimental analysis and documentation
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
 
 ## Expected Impact
 
